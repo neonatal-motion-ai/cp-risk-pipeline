@@ -1,5 +1,5 @@
 # Hyperparameters used for the results reported in the article
-# (Sci, manuscript sci-4584196). Values only: no paths, weights or data.
+# (Sci 2026, 8(12), 399, doi:10.3390/sci8120399). Values only: no paths, weights or data.
 # See docs/METHODS.md for the meaning of every entry.
 
 data:
@@ -27,7 +27,7 @@ pose_estimation:
   output: coordinates normalized to [0, 1]
   fine_tuning:
     annotated_frames: 137        # keyframes with 16/16 keypoints corrected manually (CVAT)
-    annotated_keypoints: 2219
+    annotated_keypoints: 2192    # 137 x 16
     split: by patient, 30 training videos / 8 validation videos
     train_frames: 110
     val_frames: 27

@@ -186,7 +186,8 @@ column to [0, 1] in floating point before averaging, which separated that pair
 by rounding error and gave 188/275 = 0.6836 (reported as 0.684). The
 difference is exactly half of one positive-negative pair (0.5/275 = 0.0018).
 The tie-consistent value, 0.685, is consistent with every other figure in the
-table and is proposed as a correction at the proof stage.
+table. The published article reports 0.684; the difference does not change any
+conclusion.
 
 ## 11. Notes for readers of the article
 

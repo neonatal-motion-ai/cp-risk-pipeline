@@ -29,4 +29,8 @@ preferred-citation:
   publisher:
     name: "MDPI"
   year: 2026
-  notes: "Accepted. DOI pending."
+  volume: 8
+  issue: 12
+  start: 399
+  date-published: 2026-12-03
+  doi: 10.3390/sci8120399

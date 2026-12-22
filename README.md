@@ -5,7 +5,8 @@ Reproducibility repository for the article
 > **A Neonate-Specific Self-Supervised Pose-Transformer Pipeline for Early
 > Cerebral Palsy Risk Screening from General Movement Videos.**
 > Gabriel Mauricio Ramírez Villegas, Sergio Armando Ruiz Contreras, Carlos
-> Quintero, Ana María Cardona. *Sci* (MDPI), 2026 (accepted). DOI: pending.
+> Quintero, Ana María Cardona. *Sci* **2026**, *8*(12), 399.
+> https://doi.org/10.3390/sci8120399
 
 The pipeline estimates an infant's pose from a General Movements video, encodes
 the pose sequence with a self-supervised Transformer, scores it with seven
@@ -99,7 +100,7 @@ not redistributed here; please cite and obtain it from the original repository.
 
 ## Citation
 
-See `CITATION.cff`. The DOI will be added when the article is published.
+Please cite the article (https://doi.org/10.3390/sci8120399); see `CITATION.cff`.
 
 ## License
 

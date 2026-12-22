@@ -51,7 +51,7 @@ are referenced from the code and the other documents.
   left_wrist, right_hip, right_knee, right_ankle, left_hip, left_knee,
   left_ankle, thorax, pelvis.
 * **Fine-tuning for neonates.** 137 keyframes from the corpus with all 16
-  keypoints corrected manually (2 219 keypoints, pre-annotation with the base
+  keypoints corrected manually (137 x 16 = 2 192 keypoints, pre-annotation with the base
   model + manual correction in CVAT). Preprocessing: crop around the infant's
   region of interest with 15 % padding, resize to 384x384, Gaussian target
   heatmaps (sigma = 2 px at 96x96). Split **by patient**: keyframes of 30
